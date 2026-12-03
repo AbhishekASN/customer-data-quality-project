@@ -1,0 +1,818 @@
+Customer ID,Customer Name,Segment,Country,City,State,Region
+LT-16765,Larry Tron,Consumer,united states,Escondido,  CALIFORNIA  ,West
+SM-20320,Sean Miller,Home Office,united states,Monroe,  NORTH CAROLINA  ,South
+LH-17155,Logan Haushalter,Consumer,united states,San Francisco,California,West
+LS-16945,Linda Southworth,Corporate,United States,philadelphia,Pennsylvania,East
+MA-17560,Matt Abelman,Home Office,USA,Houston,Texas,Central
+JF-15415,Jennifer Ferguson,Consumer,US,new york city,New York,East
+JC-15340,Jasper Cacioppo,Consumer,united states,Los Angeles,california,West
+EH-14125,Eugene Hildebrand,Home Office,United States,Aurora,illinois,Central
+TD-20995,Tamara Dahlen,Consumer,US,lowell,Massachusetts,East
+BM-11650,Brian Moss,Corporate,USA,  NEW YORK CITY  ,,East
+HW-14935,Helen Wasserman,Corporate,USA,  SAN DIEGO  ,California,West
+KC-16675,Kimberly Carter,Corporate,united states,Seattle,Washington,West
+BN-11470,Brad Norvell,Corporate,United States,  CARY  ,North Carolina,South
+DJ-13510,Don Jones,Corporate,united states,Murfreesboro,Tennessee,South
+SS-20875,Sung Shariari,Consumer,United States,Dallas,texas,Central
+ML-17410,Maris LaWare,Consumer,US,Fairfield,  CONNECTICUT  ,East
+DW-13540,Don Weiss,Consumer,US,Seattle,washington,West
+JH-15910,Jonathan Howell,Consumer,united states,Los Angeles,California,West
+NC-18340,Nat Carroll,Consumer,united states,  LANSING  ,  MICHIGAN  ,Central
+TH-21115,Thea Hudgings,Corporate,United States,philadelphia,,East
+ML-17755,Max Ludwig,Home Office,USA,  SUFFOLK  ,Virginia,South
+MG-18205,Mitch Gastineau,Corporate,united states,Jacksonville,florida,South
+SG-20080,Sandra Glassco,Consumer,US,Independence,Missouri,Central
+BK-11260,Berenike Kampe,Consumer,USA,New York City,new york,East
+MG-17680,Maureen Gastineau,Home Office,US,Newark,Ohio,East
+MC-17605,Matt Connell,Corporate,USA,Detroit,Michigan,Central
+ES-14080,Erin Smith,Corporate,United States,Melbourne,Florida,South
+VP-21730,Victor Preis,Home Office,United States,Las Vegas,Nevada,West
+SC-20095,Sanjit Chand,Consumer,United States,Concord,California,West
+JB-16000,Joy Bell-,Consumer,US,Brownsville,Texas,Central
+DM-13345,Denise Monton,Corporate,United States,Roswell,Georgia,South
+NF-18595,Nicole Fjeld,Home Office,US,  NEW YORK CITY  ,New York,East
+RH-19555,Ritsa Hightower,Consumer,United States,Tallahassee,Florida,South
+DK-12985,Darren Koutras,Consumer,United States,Henderson,  KENTUCKY  ,South
+EB-14170,Evan Bailliet,Consumer,USA,Wilmington,North Carolina,South
+TB-21625,Trudy Brown,Consumer,US,Grand Prairie,Texas,Central
+CB-12415,Christy Brittain,Consumer,united states,Columbus,Ohio,East
+JM-16195,Justin MacKendrick,Consumer,united states,Los Angeles,California,West
+TP-21415,Tom Prescott,Consumer,United States,  SEATTLE  ,washington,West
+GM-14695,Greg Maxwell,Corporate,United States,Los Angeles,california,West
+SW-20245,Scot Wooten,Consumer,united states,Stockton,California,West
+LB-16735,Larry Blacks,Consumer,USA,Fort Worth,Texas,Central
+EB-13705,Ed Braxton,Corporate,United States,  AKRON  ,ohio,East
+RW-19540,Rick Wilson,Corporate,USA,Mesa,Arizona,West
+DC-12850,Dan Campbell,Consumer,united states,florence,Alabama,South
+JS-15880,John Stevenson,Consumer,United States,Seattle,Washington,West
+FM-14380,Fred McMath,Consumer,US,Aurora,Colorado,West
+AC-10615,Ann Chong,Corporate,united states,New York City,New York,East
+TC-21295,Toby Carlisle,Consumer,united states,San Diego,California,West
+HG-15025,Hunter Glantz,Consumer,United States,Amarillo,  TEXAS  ,Central
+TP-21130,Theone Pippenger,Consumer,USA,Philadelphia,Pennsylvania,East
+FM-14215,Filia McAdams,Corporate,USA,Dublin,Ohio,East
+ML-17395,Marina Lichtenstein,Corporate,USA,Los Angeles,California,West
+KS-16300,Karen Seio,Corporate,United States,  LEHI  ,Utah,West
+JE-16165,Justin Ellison,Corporate,United States,Franklin,Wisconsin,Central
+DB-13360,Dennis Bolton,Home Office,United States,New York City,  NEW YORK  ,East
+SG-20890,Susan Gilcrest,Corporate,US,mcallen,Texas,Central
+DK-13225,Dean Katz,Corporate,United States,  PHILADELPHIA  ,pennsylvania,East
+DH-13075,Dave Hallsten,Corporate,United States,richmond,Kentucky,South
+JH-16180,Justin Hirsh,Consumer,United States,Pueblo,Colorado,West
+PK-19075,Pete Kriz,Consumer,United States,Madison,Wisconsin,Central
+RS-19420,Ricardo Sperren,Corporate,USA,  SEATTLE  ,Washington,West
+BD-11605,Brian Dahlen,Consumer,united states,Lawrence,,East
+DR-12940,Daniel Raglin,Home Office,USA,franklin,Massachusetts,East
+HF-14995,Herbert Flentye,Consumer,United States,Indianapolis,  INDIANA  ,Central
+AO-10810,Anthony O'Donnell,Corporate,USA,Los Angeles,California,West
+SA-20830,Sue Ann Reed,Consumer,USA,  CHICAGO  ,Illinois,Central
+BP-11290,Beth Paige,Consumer,US,Evanston,Illinois,Central
+CR-12625,Corey Roper,Home Office,USA,Lakewood,,East
+HE-14800,Harold Engle,Corporate,US,Chicago,illinois,Central
+ME-17725,Max Engle,Consumer,USA,  AURORA  ,Colorado,West
+LP-17095,Liz Preis,Consumer,united states,Murray,Kentucky,South
+CL-11890,Carl Ludwig,Consumer,united states,Everett,Massachusetts,East
+JD-16150,Justin Deggeller,Corporate,US,Minneapolis,Minnesota,Central
+AC-10420,Alyssa Crouse,Corporate,USA,san francisco,California,West
+MP-18175,Mike Pelletier,Home Office,united states,Laguna Niguel,  CALIFORNIA  ,West
+BT-11680,Brian Thompson,Consumer,United States,Newark,Ohio,East
+NC-18625,Noah Childs,Corporate,USA,Aurora,  COLORADO  ,West
+EB-14110,Eugene Barchas,Consumer,united states,Philadelphia,Pennsylvania,East
+SU-20665,Stephanie Ulpright,Home Office,united states,Jackson,Mississippi,South
+AA-10645,Anna Andreadi,Consumer,US,chester,Pennsylvania,East
+CR-12730,Craig Reiter,Consumer,United States,  COLUMBUS  ,Ohio,East
+SS-20515,Shirley Schmidt,Home Office,United States,Louisville,Kentucky,South
+MY-17380,Maribeth Yedwab,Corporate,United States,Parker,Colorado,West
+RA-19285,Ralph Arnett,Consumer,USA,New York City,new york,East
+JG-15310,Jason Gross,Corporate,United States,Providence,Rhode Island,East
+PM-18940,Paul MacIntyre,Consumer,United States,Jackson,Michigan,Central
+VB-21745,Victoria Brennan,Corporate,united states,Columbus,Georgia,South
+IG-15085,Ivan Gibson,Consumer,united states,San Diego,California,West
+DM-12955,Dario Medina,Corporate,United States,Lincoln Park,Michigan,Central
+JL-15175,James Lanier,Home Office,US,Columbia,Tennessee,South
+CM-12115,Chad McGuire,Consumer,US,New York City,New York,East
+SD-20485,Shirley Daniels,Home Office,United States,New Rochelle,New York,East
+LC-16885,Lena Creighton,Consumer,USA,  ROSEVILLE  ,California,West
+LC-16930,Linda Cazamias,Corporate,united states,Naperville,Illinois,Central
+QJ-19255,Quincy Jones,Corporate,USA,Saint Paul,Minnesota,Central
+MD-17350,Maribeth Dona,Consumer,united states,Fayetteville,Arkansas,South
+SP-20920,Susan Pistek,Consumer,United States,Los Angeles,California,West
+AH-10075,Adam Hart,Corporate,United States,new york city,New York,East
+AG-10270,Alejandro Grove,Consumer,united states,WEST JORDAN,Utah,West
+RF-19345,Randy Ferguson,Corporate,united states,Dover,New Hampshire,East
+VM-21835,Vivian Mathis,Consumer,United States,Newark,Delaware,East
+CC-12550,Clay Cheatham,Consumer,USA,San Francisco,California,West
+TT-21070,Ted Trevino,Consumer,United States,Los Angeles,California,West
+BM-11575,Brendan Murry,Corporate,US,New York City,  NEW YORK  ,East
+AJ-10780,Anthony Jacobs,Corporate,united states,Springfield,  VIRGINIA  ,South
+MS-17365,Maribeth Schnelling,Consumer,USA,Detroit,  MICHIGAN  ,Central
+JR-16210,Justin Ritter,Corporate,united states,Springfield,Ohio,East
+PO-18865,Patrick O'Donnell,Consumer,united states,Westland,Michigan,Central
+RB-19330,Randy Bradley,Consumer,united states,  PHILADELPHIA  ,Pennsylvania,East
+BD-11620,Brian DeCherney,Consumer,united states,  SAN FRANCISCO  ,  CALIFORNIA  ,West
+MS-17980,Michael Stewart,Corporate,united states,Dallas,Texas,Central
+RD-19720,Roger Demir,Consumer,USA,Daytona Beach,Florida,South
+GA-14725,Guy Armstrong,Consumer,US,Lorain,Ohio,East
+KL-16645,Ken Lonsdale,Consumer,United States,Chicago,Illinois,Central
+TM-21490,Tony Molinari,Consumer,US,Oklahoma City,Oklahoma,Central
+PW-19240,Pierre Wener,Consumer,United States,Louisville,Colorado,West
+GT-14635,Grant Thornton,Corporate,US,BURLINGTON,north carolina,South
+DK-12835,Damala Kotsonis,Corporate,USA,Salinas,california,West
+MP-17965,Michael Paige,Corporate,united states,Lawrence,massachusetts,East
+CS-12400,Christopher Schild,Home Office,United States,  CHICAGO  ,Illinois,Central
+MZ-17515,Mary Zewe,Corporate,USA,  REDLANDS  ,California,West
+JB-15400,Jennifer Braxton,Corporate,united states,Chicago,Illinois,Central
+YC-21895,Yoseph Carroll,Corporate,US,San Francisco,California,West
+NH-18610,Nicole Hansen,Corporate,USA,Irving,  TEXAS  ,Central
+DB-12910,Daniel Byrd,Home Office,US,Tampa,Florida,South
+KD-16270,Karen Daniels,Consumer,united states,Springfield,Virginia,South
+KB-16585,Ken Black,Corporate,United States,Fremont,,Central
+EH-13765,Edward Hooks,Corporate,US,Watertown,New York,East
+BF-11275,Beth Fritzler,Corporate,united states,Tucson,Arizona,West
+GB-14530,George Bell,Corporate,USA,Auburn,new york,East
+MJ-17740,Max Jones,Consumer,USA,seattle,Washington,West
+BD-11725,Bruce Degenhardt,Consumer,United States,richmond,kentucky,South
+DV-13045,Darrin Van Huff,Corporate,United States,Los Angeles,  CALIFORNIA  ,West
+SS-20140,Saphhira Shifley,Corporate,USA,Warwick,Rhode Island,East
+JH-15430,Jennifer Halladay,Consumer,United States,Burlington,,South
+EM-14200,Evan Minnotte,Home Office,USA,  VIRGINIA BEACH  ,Virginia,South
+JF-15190,Jamie Frazer,Consumer,united states,Los Angeles,California,West
+DB-13405,Denny Blanton,Consumer,United States,La Porte,Indiana,Central
+EC-14050,Erin Creighton,Consumer,united states,New York City,New York,East
+PV-18985,Paul Van Hugh,Home Office,USA,San Francisco,  CALIFORNIA  ,West
+CA-12055,Cathy Armstrong,Home Office,US,Houston,  TEXAS  ,Central
+GM-14680,Greg Matthias,Consumer,USA,Seattle,Washington,West
+TC-20980,Tamara Chand,Corporate,US,Seattle,Washington,West
+HM-14860,Harry Marie,Corporate,united states,  PHILADELPHIA  ,  PENNSYLVANIA  ,East
+HH-15010,Hilary Holden,Corporate,US,San Francisco,California,West
+CS-11860,Cari Schnelling,Consumer,United States,Jacksonville,North Carolina,South
+CA-12310,Christine Abelman,Corporate,US,  CINCINNATI  ,Ohio,East
+TA-21385,Tom Ashbrook,Home Office,United States,New York City,  NEW YORK  ,East
+EH-13945,Eric Hoffmann,Consumer,USA,Los Angeles,  CALIFORNIA  ,West
+AG-10330,Alex Grayson,Consumer,US,Stockton,California,West
+MT-18070,Michelle Tran,Home Office,united states,Los Angeles,California,West
+RA-19915,Russell Applegate,Consumer,USA,HOUSTON,Texas,Central
+DS-13030,Darrin Sayre,Home Office,united states,  SEATTLE  ,Washington,West
+JF-15565,Jill Fjeld,Consumer,USA,Dallas,Texas,Central
+HG-14845,Harry Greene,Consumer,united states,lake charles,Louisiana,South
+TS-21160,Theresa Swint,Corporate,US,Toledo,ohio,East
+SH-20395,Shahid Hopkins,Consumer,United States,Arlington,Virginia,South
+JS-15940,Joni Sundaresam,Home Office,US,Park Ridge,Illinois,Central
+RB-19435,Richard Bierner,Consumer,united states,Saint Louis,Missouri,Central
+MY-18295,Muhammed Yedwab,Corporate,US,  GRAPEVINE  ,Texas,Central
+RP-19270,Rachel Payne,Corporate,United States,Riverside,California,West
+CM-12655,Corinna Mitchell,Home Office,US,Los Angeles,California,West
+AR-10345,Alex Russell,Corporate,US,Lawrence,Massachusetts,East
+RD-19480,Rick Duston,Consumer,united states,Olympia,Washington,West
+TC-21145,Theresa Coyne,Corporate,USA,Lakewood,New Jersey,East
+AP-10915,Arthur Prichep,Consumer,United States,  PALM COAST  ,florida,South
+DK-13375,Dennis Kane,Consumer,United States,Marion,Ohio,East
+EH-14185,Evan Henry,Consumer,United States,Decatur,Alabama,South
+PL-18925,Paul Lucas,Home Office,united states,Chicago,Illinois,Central
+DB-13060,Dave Brooks,Consumer,united states,Seattle,,West
+CM-12445,Chuck Magee,Consumer,USA,SAN FRANCISCO,California,West
+NS-18640,Noel Staavos,Corporate,United States,Chicago,illinois,Central
+DP-13165,David Philippe,Consumer,USA,  NEW YORK CITY  ,New York,East
+RO-19780,Rose O'Brian,Consumer,United States,Memphis,Tennessee,South
+MO-17950,Michael Oakman,Consumer,United States,  DALLAS  ,Texas,Central
+BS-11380,Bill Stewart,Corporate,united states,Skokie,Illinois,Central
+DV-13465,Dianna Vittorini,Consumer,United States,denver,Colorado,West
+EP-13915,Emily Phan,Consumer,united states,Chicago,Illinois,Central
+PF-19225,Phillip Flathmann,Consumer,united states,San Francisco,  CALIFORNIA  ,West
+JD-15790,John Dryer,Consumer,USA,COPPELL,Texas,Central
+DW-13480,Dianna Wilson,Home Office,US,lakeville,Minnesota,Central
+MV-17485,Mark Van Huff,Consumer,united states,Arlington,Virginia,South
+CC-12145,Charles Crestani,Consumer,USA,Los Angeles,California,West
+RB-19360,Raymond Buch,Consumer,United States,auburn,new york,East
+ME-17320,Maria Etezadi,Home Office,United States,Columbus,Georgia,South
+DO-13645,Doug O'Connell,Consumer,united states,Los Angeles,California,West
+MV-18190,Mike Vittorini,Consumer,United States,New York City,New York,East
+PG-18820,Patrick Gardner,Consumer,United States,San Francisco,California,West
+SC-20230,Scot Coram,Corporate,United States,Arlington,Texas,Central
+MM-18055,Michelle Moray,Consumer,United States,Seattle,washington,West
+CB-12025,Cassandra Brandow,Consumer,USA,Hamilton,Ohio,East
+MR-17545,Mathew Reese,Home Office,USA,Philadelphia,  PENNSYLVANIA  ,East
+AZ-10750,Annie Zypern,Consumer,USA,  NEW YORK CITY  ,New York,East
+KF-16285,Karen Ferguson,Home Office,US,Manteca,  CALIFORNIA  ,West
+TT-21265,Tim Taslimi,Corporate,USA,  LOS ANGELES  ,,West
+MM-17920,Michael Moore,Consumer,united states,San Francisco,California,West
+RB-19705,Roger Barcio,Home Office,USA,Portland,,West
+LC-16960,Lindsay Castell,Home Office,united states,Arlington,virginia,South
+KT-16480,Kean Thornton,Consumer,United States,Buffalo,New York,East
+TS-21085,Thais Sissman,Consumer,united states,Phoenix,Arizona,West
+DO-13435,Denny Ordway,Consumer,United States,Pembroke Pines,Florida,South
+EJ-13720,Ed Jacobs,Consumer,united states,San Diego,california,West
+JR-15670,Jim Radford,Consumer,united states,Middletown,Connecticut,East
+BD-11635,Brian Derr,Consumer,US,Bowling Green,Kentucky,South
+RD-19660,Robert Dilbeck,Home Office,US,saint peters,Missouri,Central
+CS-12355,Christine Sundaresam,Consumer,united states,Roswell,Georgia,South
+PT-19090,Pete Takahito,Consumer,USA,Houston,texas,Central
+DL-13315,Delfina Latchford,Consumer,united states,New York City,New York,East
+LL-16840,Lauren Leatherbury,Consumer,USA,Rochester,New York,East
+CC-12220,Chris Cortes,Consumer,united states,La Porte,Indiana,Central
+SC-20020,Sam Craven,Consumer,United States,Plano,Texas,Central
+SM-20950,Suzanne McNair,Corporate,USA,Greenville,North Carolina,South
+DP-13105,Dave Poirier,Corporate,USA,Salinas,california,West
+MC-18130,Mike Caudle,Corporate,united states,  MONROE  ,louisiana,South
+EB-13870,Emily Burns,Consumer,USA,orem,Utah,West
+MS-17530,MaryBeth Skach,Consumer,united states,San Diego,California,West
+FC-14335,Fred Chung,Corporate,US,Mesquite,texas,Central
+RM-19675,Robert Marley,Home Office,USA,  MONROE  ,Louisiana,South
+GG-14650,Greg Guthrie,Corporate,US,Bristol,Tennessee,South
+EH-13990,Erica Hackney,Consumer,United States,Roswell,georgia,South
+NL-18310,Nancy Lomonaco,Home Office,US,Los Angeles,california,West
+DP-13390,Dennis Pardue,Home Office,US,Peoria,Illinois,Central
+CC-12370,Christopher Conant,Consumer,USA,Fayetteville,  NORTH CAROLINA  ,South
+SB-20185,Sarah Brown,Consumer,US,Concord,  NEW HAMPSHIRE  ,East
+TR-21325,Toby Ritter,Consumer,US,Belleville,new jersey,East
+JS-15685,Jim Sink,Corporate,US,Los Angeles,California,West
+RC-19825,Roy Collins,Consumer,US,Chicago,Illinois,Central
+EK-13795,Eileen Kiefer,Home Office,United States,Santa Ana,California,West
+NW-18400,Natalie Webber,Consumer,united states,Tigard,Oregon,West
+EL-13735,Ed Ludwig,Home Office,united states,Columbia,  MARYLAND  ,East
+CC-12610,Corey Catlett,Corporate,united states,  PHILADELPHIA  ,Pennsylvania,East
+AB-10105,Adrian Barton,Consumer,USA,  PHOENIX  ,arizona,West
+KH-16630,Ken Heidel,Corporate,United States,  SAN ANTONIO  ,Texas,Central
+PO-19180,Philisse Overcash,Home Office,united states,Chicago,Illinois,Central
+RB-19795,Ross Baird,Home Office,united states,gastonia,North Carolina,South
+JO-15145,Jack O'Briant,Corporate,United States,Philadelphia,Pennsylvania,East
+PF-19165,Philip Fox,Consumer,US,Bloomington,illinois,Central
+MM-18280,Muhammed MacIntyre,Corporate,US,Quincy,Illinois,Central
+NP-18685,Nora Pelletier,Home Office,united states,  NIAGARA FALLS  ,New York,East
+TB-21250,Tim Brockman,Consumer,USA,new york city,New York,East
+GH-14485,Gene Hale,Corporate,united states,  RICHARDSON  ,Texas,Central
+CP-12340,Christine Phan,Corporate,United States,New York City,,East
+CS-12490,Cindy Schnelling,Corporate,USA,Conroe,Texas,Central
+AJ-10795,Anthony Johnson,Corporate,USA,Saint Petersburg,  FLORIDA  ,South
+MZ-17335,Maria Zettner,Home Office,USA,  SAN DIEGO  ,California,West
+RH-19510,Rick Huthwaite,Home Office,USA,Providence,,East
+LD-17005,Lisa DeCherney,Consumer,united states,San Francisco,California,West
+JK-16120,Julie Kriz,Home Office,US,  AURORA  ,Illinois,Central
+SF-20200,Sarah Foster,Consumer,United States,  MARYSVILLE  ,Washington,West
+RR-19315,Ralph Ritter,Consumer,US,san francisco,California,West
+CD-12280,Christina DeMoss,Consumer,United States,Seattle,washington,West
+CD-12790,Cynthia Delaney,Home Office,USA,san diego,California,West
+DA-13450,Dianna Arnett,Home Office,USA,  HOUSTON  ,Texas,Central
+ND-18460,Neil Ducich,Corporate,united states,Macon,  GEORGIA  ,South
+SC-20575,Sonia Cooley,Consumer,USA,Mishawaka,Indiana,Central
+RD-19810,Ross DeVincentis,Home Office,US,Los Angeles,California,West
+BF-11215,Benjamin Farhat,Home Office,United States,Albuquerque,New Mexico,West
+LD-16855,Lela Donovan,Corporate,united states,Chicago,  ILLINOIS  ,Central
+JC-15775,John Castell,Consumer,United States,San Antonio,Texas,Central
+ML-18040,Michelle Lonsdale,Corporate,US,Albuquerque,New Mexico,West
+RF-19735,Roland Fjeld,Consumer,united states,Trenton,Michigan,Central
+PM-19135,Peter McVee,Home Office,US,Detroit,Michigan,Central
+DB-13210,Dean Braden,Consumer,USA,Houston,texas,Central
+JE-15745,Joel Eaton,Consumer,US,Memphis,Tennessee,South
+YS-21880,Yana Sorensen,Corporate,US,Burlington,  NORTH CAROLINA  ,South
+RW-19630,Rob Williams,Corporate,USA,Dallas,Texas,Central
+LA-16780,Laura Armstrong,Corporate,United States,  TAYLOR  ,  MICHIGAN  ,Central
+TM-21010,Tamara Manning,Consumer,united states,  SAN FRANCISCO  ,California,West
+JH-15820,John Huston,Consumer,USA,kent,ohio,East
+CL-12700,Craig Leslie,Home Office,United States,Springfield,missouri,Central
+ND-18370,Natalie DeCherney,Consumer,united states,Louisville,Kentucky,South
+CM-12190,Charlotte Melton,Consumer,united states,Philadelphia,pennsylvania,East
+BH-11710,Brosina Hoffman,Consumer,USA,Los Angeles,california,West
+PC-19000,Pauline Chand,Home Office,united states,Los Angeles,California,West
+BP-11185,Ben Peterman,Corporate,USA,Arvada,colorado,West
+TH-21100,Thea Hendricks,Consumer,united states,Los Angeles,California,West
+KB-16405,Katrina Bavinger,Home Office,USA,Apple Valley,California,West
+JK-15325,Jason Klamczynski,Corporate,United States,Dallas,Texas,Central
+MG-17650,Matthew Grinstein,Home Office,united states,Philadelphia,,East
+JJ-15760,Joel Jenkins,Home Office,united states,Springfield,  VIRGINIA  ,South
+CC-12670,Craig Carreira,Consumer,US,New York City,  NEW YORK  ,East
+CS-12505,Cindy Stewart,Consumer,united states,  THOMASVILLE  ,North Carolina,South
+RW-19690,Robert Waldorf,Consumer,United States,Wilmington,  NORTH CAROLINA  ,South
+PH-18790,Patricia Hirasaki,Home Office,united states,  LAKELAND  ,Florida,South
+BW-11065,Barry Weirich,Consumer,US,Raleigh,North Carolina,South
+PO-19195,Phillina Ober,Home Office,US,Naperville,,Central
+CV-12295,Christina VanderZanden,Consumer,US,fresno,,West
+EB-13840,Ellis Ballard,Corporate,United States,Seattle,  WASHINGTON  ,West
+HA-14905,Helen Abelman,Consumer,USA,New York City,,East
+KH-16690,Kristen Hastings,Corporate,USA,San Francisco,California,West
+VF-21715,Vicky Freymann,Home Office,united states,Columbus,Indiana,Central
+LP-17080,Liz Pelletier,Consumer,USA,San Francisco,California,West
+AG-10300,Aleksandra Gannaway,Corporate,US,Los Angeles,California,West
+PB-19150,Philip Brown,Consumer,united states,Los Angeles,,West
+KD-16495,Keith Dawkins,Corporate,united states,New York City,,East
+LW-17125,Liz Willingham,Consumer,US,NORWICH,Connecticut,East
+SJ-20215,Sarah Jordon,Consumer,USA,Grand Prairie,Texas,Central
+DL-13495,Dionis Lloyd,Corporate,US,  SAN FRANCISCO  ,California,West
+JJ-15445,Jennifer Jackson,Consumer,united states,  LOS ANGELES  ,California,West
+JO-15280,Jas O'Carroll,Consumer,united states,los angeles,California,West
+SV-20815,Stuart Van,Corporate,united states,Houston,Texas,Central
+TB-21595,Troy Blackwell,Consumer,united states,Columbus,Indiana,Central
+JG-15115,Jack Garza,Consumer,United States,Des Moines,Washington,West
+AF-10870,Art Ferguson,Consumer,United States,  COLLEGE STATION  ,  TEXAS  ,Central
+CC-12685,Craig Carroll,Consumer,united states,Greensboro,  NORTH CAROLINA  ,South
+AH-10210,Alan Hwang,Consumer,USA,Brentwood,California,West
+BF-11080,Bart Folk,Consumer,US,Baltimore,Maryland,East
+DB-13660,Duane Benoit,Consumer,US,Oceanside,  NEW YORK  ,East
+TZ-21580,Tracy Zic,Consumer,United States,Louisville,,West
+LC-17050,Liz Carlisle,Consumer,US,Mission Viejo,  CALIFORNIA  ,West
+NB-18655,Nona Balk,Corporate,United States,  DALLAS  ,Texas,Central
+NM-18445,Nathan Mautz,Home Office,United States,New York City,New York,East
+AS-10285,Alejandro Savely,Corporate,USA,San Francisco,  CALIFORNIA  ,West
+JL-15850,John Lucas,Consumer,US,Philadelphia,  PENNSYLVANIA  ,East
+MF-17665,Maureen Fritzler,Corporate,united states,  TOLEDO  ,Ohio,East
+LS-16975,Lindsay Shagiari,Home Office,USA,Los Angeles,  CALIFORNIA  ,West
+KN-16390,Katherine Nockton,Corporate,United States,los angeles,  CALIFORNIA  ,West
+AG-10675,Anna Gayman,Consumer,US,Houston,  TEXAS  ,Central
+JK-15730,Joe Kamberova,Consumer,United States,asheville,North Carolina,South
+SP-20620,Stefania Perrino,Corporate,USA,Philadelphia,,East
+SC-20845,Sung Chung,Consumer,USA,Arlington Heights,illinois,Central
+DL-12865,Dan Lawera,Consumer,united states,Cincinnati,Ohio,East
+TS-21205,Thomas Seio,Corporate,United States,Hackensack,New Jersey,East
+AF-10885,Art Foster,Consumer,United States,Louisville,Kentucky,South
+GR-14560,Georgia Rosenberg,Corporate,united states,  SAN FRANCISCO  ,California,West
+SV-20935,Susan Vittorini,Consumer,united states,  NEW YORK CITY  ,New York,East
+CS-12460,Chuck Sachs,Consumer,united states,Columbus,Georgia,South
+PG-18895,Paul Gonzalez,Consumer,united states,Rochester,Minnesota,Central
+DJ-13420,Denny Joy,Corporate,united states,warner robins,Georgia,South
+RC-19960,Ryan Crowe,Consumer,US,Columbus,  OHIO  ,East
+CW-11905,Carl Weiss,Home Office,US,Huntsville,texas,Central
+GK-14620,Grace Kelly,Corporate,USA,Hesperia,California,West
+CG-12040,Catherine Glotzbach,Home Office,US,  PHILADELPHIA  ,Pennsylvania,East
+RS-19870,Roy Skaria,Home Office,united states,burlington,Iowa,Central
+SC-20695,Steve Chapman,Corporate,US,Hialeah,Florida,South
+DN-13690,Duane Noonan,Consumer,United States,San Francisco,California,West
+AP-10720,Anne Pryor,Home Office,USA,New York City,  NEW YORK  ,East
+LR-17035,Lisa Ryan,Corporate,United States,Philadelphia,Pennsylvania,East
+HA-14920,Helen Andreada,Consumer,USA,Pasadena,california,West
+NS-18505,Neola Schneider,Consumer,United States,Dallas,,Central
+DH-13675,Duane Huffman,Home Office,United States,Quincy,  MASSACHUSETTS  ,East
+CL-12565,Clay Ludtke,Consumer,united states,Urbandale,Iowa,Central
+BM-11785,Bryan Mills,Consumer,United States,COLUMBUS,Ohio,East
+RE-19450,Richard Eichhorn,Consumer,USA,Dallas,Texas,Central
+AR-10570,Anemone Ratner,Consumer,united states,Columbus,georgia,South
+AR-10510,Andrew Roberts,Consumer,USA,  PHILADELPHIA  ,Pennsylvania,East
+MO-17800,Meg O'Connel,Home Office,US,New York City,New York,East
+PS-18970,Paul Stevenson,Home Office,United States,  CHICAGO  ,Illinois,Central
+GB-14575,Giulietta Baptist,Consumer,United States,Philadelphia,Pennsylvania,East
+GT-14635,Grant Thornton,Corporate,US,Burlington,north carolina,South
+CA-12265,Christina Anderson,Consumer,US,  CHICAGO  ,,Central
+DS-13180,David Smith,Corporate,United States,detroit,  MICHIGAN  ,Central
+RS-19765,Roland Schwarz,Corporate,United States,mount vernon,New York,East
+KC-16540,Kelly Collister,Consumer,USA,San Diego,california,West
+MH-18115,Mick Hernandez,Home Office,united states,Chester,Pennsylvania,East
+NG-18430,Nathan Gelder,Consumer,USA,Cincinnati,Ohio,East
+LR-16915,Lena Radford,Consumer,United States,  SAN DIEGO  ,California,West
+BT-11395,Bill Tyler,Corporate,united states,detroit,Michigan,Central
+DR-12880,Dan Reichenbach,Corporate,United States,chicago,Illinois,Central
+TC-21535,Tracy Collins,Home Office,USA,Arlington,Virginia,South
+RD-19930,Russell D'Ascenzo,Consumer,united states,Austin,Texas,Central
+LW-16825,Laurel Workman,Corporate,USA,  DELTONA  ,Florida,South
+SS-20410,Shahid Shariari,Consumer,united states,Los Angeles,California,West
+SR-20425,Sharelle Roach,Home Office,USA,Louisville,  COLORADO  ,West
+RB-19570,Rob Beeghly,Consumer,US,Columbus,Indiana,Central
+JF-15490,Jeremy Farry,Consumer,USA,Seattle,  WASHINGTON  ,West
+RB-19645,Robert Barroso,Corporate,US,NORTH LAS VEGAS,Nevada,West
+RP-19855,Roy Phan,Corporate,US,Kenosha,Wisconsin,Central
+CR-12580,Clay Rozendal,Home Office,US,Elmhurst,Illinois,Central
+AA-10315,Alex Avila,Consumer,USA,Minneapolis,minnesota,Central
+PB-19210,Phillip Breyer,Corporate,US,  TULSA  ,Oklahoma,Central
+RF-19840,Roy Französisch,Consumer,USA,  NEW YORK CITY  ,new york,East
+EH-14005,Erica Hernandez,Home Office,USA,  DENVER  ,Colorado,West
+GD-14590,Giulietta Dortch,Corporate,United States,philadelphia,Pennsylvania,East
+MH-18025,Michelle Huthwaite,Consumer,USA,Seattle,Washington,West
+MN-17935,Michael Nguyen,Consumer,USA,Dallas,Texas,Central
+BP-11050,Barry Pond,Corporate,United States,Cranston,Rhode Island,East
+DP-13000,Darren Powers,Consumer,US,New Albany,Indiana,Central
+CS-12250,Chris Selesnick,Corporate,US,Bossier City,Louisiana,South
+PS-18760,Pamela Stobb,Consumer,United States,Los Angeles,California,West
+IL-15100,Ivan Liston,Consumer,united states,San Francisco,California,West
+AH-10690,Anna Häberlin,Corporate,USA,New York City,New York,East
+GT-14755,Guy Thornton,Consumer,USA,harlingen,Texas,Central
+KB-16315,Karl Braun,Consumer,US,Minneapolis,minnesota,Central
+KC-16255,Karen Carlisle,Corporate,US,San Francisco,California,West
+BS-11755,Bruce Stewart,Consumer,United States,Denver,Colorado,West
+BF-10975,Barbara Fisher,Corporate,united states,Charlotte,North Carolina,South
+BD-11320,Bill Donatelli,Consumer,US,san francisco,California,West
+TT-21220,Thomas Thornton,Consumer,United States,Houston,Texas,Central
+SN-20560,Skye Norling,Home Office,USA,los angeles,california,West
+LH-16900,Lena Hernandez,Consumer,US,dover,Delaware,East
+NP-18325,Naresj Patel,Consumer,united states,Waynesboro,Virginia,South
+CY-12745,Craig Yedwab,Corporate,United States,Oakland,california,West
+LW-16990,Lindsay Williams,Corporate,US,san francisco,  CALIFORNIA  ,West
+BF-11020,Barry Französisch,Corporate,US,green bay,  WISCONSIN  ,Central
+CM-12385,Christopher Martinez,Consumer,United States,atlanta,Georgia,South
+NF-18385,Natalie Fritzler,Consumer,USA,Jackson,Mississippi,South
+VW-21775,Victoria Wilson,Corporate,united states,Medina,,East
+KH-16330,Katharine Harms,Corporate,USA,bowling green,kentucky,South
+VM-21685,Valerie Mitchum,Home Office,united states,westfield,New Jersey,East
+SC-20380,Shahid Collister,Consumer,USA,Seattle,Washington,West
+ML-18265,Muhammed Lee,Consumer,US,Seattle,  WASHINGTON  ,West
+PP-18955,Paul Prost,Home Office,US,Smyrna,Georgia,South
+HZ-14950,Henia Zydlo,Consumer,USA,columbus,  OHIO  ,East
+PW-19030,Pauline Webber,Corporate,united states,Richmond,Kentucky,South
+CA-12775,Cynthia Arntzen,Consumer,US,Tampa,Florida,South
+BD-11500,Bradley Drucker,Consumer,united states,Green Bay,Wisconsin,Central
+JE-15475,Jeremy Ellison,Consumer,USA,Troy,new york,East
+BS-11800,Bryan Spruell,Home Office,US,New York City,New York,East
+GW-14605,Giulietta Weimer,Consumer,United States,Seattle,Washington,West
+ED-13885,Emily Ducich,Home Office,USA,san diego,California,West
+KE-16420,Katrina Edelman,Corporate,United States,Bristol,Tennessee,South
+TB-21190,Thomas Brumley,Home Office,USA,Fayetteville,Arkansas,South
+RD-19900,Ruben Dartt,Consumer,US,Carlsbad,New Mexico,West
+CK-12595,Clytie Kelty,Consumer,united states,grove city,Ohio,East
+CW-11905,Carl Weiss,Home Office,US,HUNTSVILLE,texas,Central
+NP-18670,Nora Paige,Consumer,US,Edmond,Oklahoma,Central
+EM-13825,Elizabeth Moffitt,Corporate,US,SIOUX FALLS,South Dakota,Central
+SH-20635,Stefanie Holloman,Corporate,United States,jackson,  TENNESSEE  ,South
+BD-11560,Brendan Dodson,Home Office,US,Fresno,California,West
+KH-16360,Katherine Hughes,Consumer,US,Philadelphia,Pennsylvania,East
+CB-12535,Claudia Bergmann,Corporate,USA,Chapel Hill,North Carolina,South
+SG-20605,Speros Goranitis,Consumer,US,New York City,  NEW YORK  ,East
+JD-15790,John Dryer,Consumer,USA,coppell,Texas,Central
+JD-16015,Joy Daniels,Consumer,United States,Chicago,,Central
+JS-16030,Joy Smith,Consumer,US,Houston,Texas,Central
+IM-15070,Irene Maddox,Consumer,USA,seattle,Washington,West
+TB-21175,Thomas Boland,Corporate,USA,  HOUSTON  ,Texas,Central
+BT-11305,Beth Thompson,Home Office,USA,  COSTA MESA  ,California,West
+DB-13270,Deborah Brumfield,Home Office,USA,San Diego,California,West
+TW-21025,Tamara Willingham,Home Office,USA,  SCOTTSDALE  ,Arizona,West
+TB-21520,Tracy Blumstein,Consumer,United States,Philadelphia,Pennsylvania,East
+MC-17575,Matt Collins,Consumer,United States,CINCINNATI,Ohio,East
+JC-15385,Jenna Caffey,Consumer,united states,Kent,Washington,West
+AG-10390,Allen Goldenen,Consumer,US,Cincinnati,Ohio,East
+BM-11140,Becky Martin,Consumer,united states,San Antonio,Texas,Central
+BN-11515,Bradley Nguyen,Consumer,United States,  LOS ANGELES  ,california,West
+AB-10150,Aimee Bixby,Consumer,United States,  LONG BEACH  ,New York,East
+KW-16570,Kelly Williams,Consumer,US,Clarksville,Tennessee,South
+AA-10480,Andrew Allen,Consumer,USA,Concord,North Carolina,South
+AC-10450,Amy Cox,Consumer,US,Minneapolis,  MINNESOTA  ,Central
+LS-17200,Luke Schmidt,Corporate,united states,Skokie,Illinois,Central
+MG-17695,Maureen Gnade,Consumer,US,Buffalo,New York,East
+MC-17845,Michael Chen,Consumer,US,  JACKSON  ,  MISSISSIPPI  ,South
+RR-19525,Rick Reed,Corporate,united states,Lowell,Massachusetts,East
+LH-17020,Lisa Hazard,Consumer,USA,Columbus,Ohio,East
+NK-18490,Neil Knudson,Home Office,US,Seattle,Washington,West
+TS-21430,Tom Stivers,Corporate,united states,Los Angeles,California,West
+SO-20335,Sean O'Donnell,Consumer,US,Fort Lauderdale,florida,South
+JM-15265,Janet Molinari,Corporate,USA,New York City,New York,East
+BW-11110,Bart Watters,Corporate,US,Milwaukee,  WISCONSIN  ,Central
+AS-10135,Adrian Shami,Home Office,united states,New York City,new york,East
+RK-19300,Ralph Kennedy,Consumer,US,Philadelphia,Pennsylvania,East
+DB-12970,Darren Budd,Corporate,united states,Los Angeles,California,West
+AR-10540,Andy Reiter,Consumer,USA,New York City,New York,East
+LF-17185,Luke Foster,Consumer,united states,Miami,  FLORIDA  ,South
+KA-16525,Kelly Andreada,Consumer,united states,ontario,  CALIFORNIA  ,West
+MC-17590,Matt Collister,Corporate,united states,Perth Amboy,New Jersey,East
+PC-18745,Pamela Coakley,Corporate,United States,San Francisco,California,West
+MK-18160,Mike Kennedy,Consumer,US,  JACKSONVILLE  ,Florida,South
+DG-13300,Deirdre Greer,Corporate,US,Philadelphia,Pennsylvania,East
+AB-10255,Alejandro Ballentine,Home Office,united states,Lorain,Ohio,East
+AT-10735,Annie Thurman,Consumer,USA,seattle,Washington,West
+MO-17500,Mary O'Rourke,Consumer,US,New York City,New York,East
+EB-13930,Eric Barreto,Consumer,United States,San Francisco,California,West
+BW-11200,Ben Wallace,Consumer,US,Boynton Beach,florida,South
+CS-12175,Charles Sheldon,Corporate,USA,Columbia,Tennessee,South
+JR-15700,Jocasta Rupert,Consumer,united states,JACKSONVILLE,Florida,South
+BF-11005,Barry Franz,Home Office,united states,Pasadena,California,West
+EN-13780,Edward Nazzal,Consumer,US,New York City,new york,East
+CA-11965,Carol Adams,Corporate,United States,hoover,Alabama,South
+PJ-19015,Pauline Johnson,Consumer,United States,Santa Ana,california,West
+LC-16870,Lena Cacioppo,Consumer,USA,aurora,Colorado,West
+Co-12640,Corey-Lock,Consumer,US,Philadelphia,pennsylvania,East
+PJ-18835,Patrick Jones,Corporate,US,Murfreesboro,Tennessee,South
+DK-13090,Dave Kipp,Consumer,USA,Seattle,Washington,West
+CM-12235,Chris McAfee,Consumer,USA,Carrollton,  TEXAS  ,Central
+MS-17830,Melanie Seite,Consumer,United States,Laredo,Texas,Central
+Dl-13600,Dorris liebe,Corporate,USA,Pasadena,  TEXAS  ,Central
+DM-13525,Don Miller,Corporate,USA,Houston,  TEXAS  ,Central
+MC-17575,Matt Collins,Consumer,United States,cincinnati,Ohio,East
+JS-15595,Jill Stevenson,Corporate,United States,Los Angeles,California,West
+SC-20440,Shaun Chance,Corporate,US,Aurora,Colorado,West
+EJ-14155,Eva Jacobs,Consumer,united states,gulfport,Mississippi,South
+EM-14065,Erin Mull,Consumer,USA,  NEW YORK CITY  ,New York,East
+TT-21460,Tonja Turnell,Home Office,USA,Aurora,Illinois,Central
+AG-10900,Arthur Gainer,Consumer,United States,Tucson,  ARIZONA  ,West
+BB-11545,Brenda Bowman,Corporate,united states,Houston,Texas,Central
+FG-14260,Frank Gastineau,Home Office,united states,San Francisco,  CALIFORNIA  ,West
+TP-21565,Tracy Poddar,Corporate,united states,Aurora,Colorado,West
+MS-17710,Maurice Satty,Consumer,united states,Mesa,Arizona,West
+RA-19915,Russell Applegate,Consumer,USA,Houston,Texas,Central
+CM-12715,Craig Molinari,Corporate,United States,Huntsville,Texas,Central
+SR-20740,Steven Roelle,Home Office,united states,New York City,  NEW YORK  ,East
+MT-17815,Meg Tillman,Consumer,USA,Scottsdale,Arizona,West
+KD-16615,Ken Dana,Corporate,US,Scottsdale,Arizona,West
+BP-11230,Benjamin Patterson,Consumer,US,spokane,Washington,West
+MC-17635,Matthew Clasen,Corporate,United States,Saint Louis,Missouri,Central
+KH-16630,Ken Heidel,Corporate,United States,  SAN ANTONIO  ,Texas,Central
+BS-11590,Brendan Sweed,Corporate,United States,Gilbert,Arizona,West
+KL-16555,Kelly Lampkin,Corporate,US,Colorado Springs,Colorado,West
+WB-21850,William Brown,Consumer,united states,philadelphia,Pennsylvania,East
+SP-20650,Stephanie Phelps,Corporate,United States,San Jose,California,West
+Dp-13240,Dean percer,Home Office,united states,Murray,  UTAH  ,West
+FO-14305,Frank Olsen,Consumer,united states,new york city,New York,East
+JL-15505,Jeremy Lonsdale,Consumer,US,New York City,,East
+NC-18415,Nathan Cano,Consumer,US,Jacksonville,North Carolina,South
+PF-19120,Peter Fuller,Consumer,USA,Gilbert,Arizona,West
+MG-17875,Michael Grace,Home Office,USA,  NEW YORK CITY  ,new york,East
+LM-17065,Liz MacKendrick,Consumer,US,Springfield,Ohio,East
+AH-10465,Amy Hunt,Consumer,united states,New York City,New York,East
+CR-12820,Cyra Reiten,Home Office,united states,New York City,  NEW YORK  ,East
+CJ-11875,Carl Jackson,Corporate,united states,Philadelphia,pennsylvania,East
+SS-20590,Sonia Sunley,Consumer,USA,Seattle,Washington,West
+AH-10030,Aaron Hawkins,Corporate,US,Philadelphia,Pennsylvania,East
+SG-20470,Sheri Gordon,Consumer,United States,New York City,  NEW YORK  ,East
+SN-20710,Steve Nguyen,Home Office,USA,Houston,texas,Central
+LS-17230,Lycoris Saunders,Consumer,US,Dover,Delaware,East
+KM-16720,Kunst Miller,Consumer,US,Los Angeles,  CALIFORNIA  ,West
+SV-20365,Seth Vernon,Consumer,USA,Dover,Delaware,East
+FH-14275,Frank Hawley,Corporate,united states,  LA PORTE  ,Indiana,Central
+TG-21640,Trudy Glocke,Consumer,United States,Long Beach,California,West
+CM-12445,Chuck Magee,Consumer,USA,San Francisco,California,West
+KW-16435,Katrina Willman,Consumer,united states,New York City,new york,East
+SM-20905,Susan MacKendrick,Consumer,USA,Newark,Ohio,East
+EB-13750,Edward Becker,Corporate,United States,seattle,washington,West
+SZ-20035,Sam Zeldin,Home Office,US,Pico Rivera,california,West
+AB-10015,Aaron Bergman,Consumer,united states,Seattle,Washington,West
+DB-13120,David Bremer,Corporate,US,Santa Clara,California,West
+JA-15970,Joseph Airdo,Consumer,United States,  PHOENIX  ,  ARIZONA  ,West
+JK-15205,Jamie Kunitz,Consumer,United States,San Francisco,California,West
+BT-11485,Brad Thomas,Home Office,US,Clinton,Maryland,East
+AB-10600,Ann Blume,Corporate,United States,Tucson,arizona,West
+MB-17305,Maria Bertelson,Consumer,United States,  AKRON  ,Ohio,East
+SP-20545,Sibella Parks,Corporate,USA,New York City,New York,East
+PR-18880,Patrick Ryan,Consumer,USA,OAKLAND,California,West
+CJ-12010,Caroline Jumper,Consumer,USA,Huntington Beach,California,West
+CC-12430,Chuck Clark,Home Office,United States,Columbus,  INDIANA  ,Central
+JL-15835,John Lee,Consumer,united states,Mission Viejo,California,West
+GM-14440,Gary McGarr,Consumer,USA,San Francisco,California,West
+GA-14515,George Ashbrook,Consumer,United States,San Francisco,california,West
+MH-17440,Mark Haberlin,Corporate,US,New York City,New York,East
+HG-14965,Henry Goldwyn,Corporate,United States,los angeles,California,West
+MH-17785,Maya Herman,Corporate,United States,Lindenhurst,new york,East
+AB-10165,Alan Barnes,Consumer,US,Los Angeles,california,West
+BP-11095,Bart Pistole,Corporate,US,Peoria,Illinois,Central
+NP-18700,Nora Preis,Consumer,United States,Fresno,California,West
+KN-16450,Kean Nguyen,Corporate,United States,Jacksonville,Florida,South
+CC-12475,Cindy Chapman,Consumer,united states,  NEW YORK CITY  ,New York,East
+JH-15985,Joseph Holt,Consumer,United States,Saginaw,,Central
+HP-14815,Harold Pawlan,Home Office,United States,Fort Worth,Texas,Central
+DL-13330,Denise Leinenbach,Consumer,United States,Las Cruces,New Mexico,West
+TS-21505,Tony Sayre,Consumer,USA,  COLUMBIA  ,Tennessee,South
+CS-11950,Carlos Soltero,Consumer,united states,  CHICAGO  ,Illinois,Central
+DJ-13630,Doug Jacobs,Consumer,USA,New York City,New York,East
+DE-13255,Deanra Eno,Home Office,USA,springfield,Ohio,East
+AH-10120,Adrian Hane,Home Office,United States,  TUCSON  ,  ARIZONA  ,West
+HJ-14875,Heather Jas,Home Office,US,  JACKSONVILLE  ,Florida,South
+DW-13195,David Wiener,Corporate,United States,Houston,texas,Central
+DD-13570,Dorothy Dickinson,Consumer,USA,  HOUSTON  ,Texas,Central
+HR-14830,Harold Ryan,Corporate,United States,  SEATTLE  ,Washington,West
+MW-18220,Mitch Webber,Consumer,united states,new york city,New York,East
+JG-15805,John Grady,Corporate,USA,New York City,New York,East
+HL-15040,Hunter Lopez,Consumer,united states,Houston,,Central
+CD-11920,Carlos Daly,Consumer,US,Lake Elsinore,  CALIFORNIA  ,West
+TH-21235,Tiffany House,Corporate,US,  DALLAS  ,Texas,Central
+AB-10060,Adam Bellavance,Home Office,united states,  NEW YORK CITY  ,New York,East
+EG-13900,Emily Grady,Consumer,US,Oceanside,  NEW YORK  ,East
+PR-18880,Patrick Ryan,Consumer,USA,Oakland,California,West
+SF-20065,Sandra Flanagan,Consumer,United States,philadelphia,Pennsylvania,East
+BP-11155,Becky Pak,Consumer,united states,Columbus,Georgia,South
+JE-15610,Jim Epp,Corporate,US,Milwaukee,Wisconsin,Central
+MB-18085,Mick Brown,Consumer,united states,Vineland,New Jersey,East
+AS-10225,Alan Schoenberger,Corporate,US,New York City,New York,East
+JK-15625,Jim Karlsson,Consumer,United States,Seattle,washington,West
+AD-10180,Alan Dominguez,Home Office,USA,Houston,Texas,Central
+KB-16600,Ken Brennan,Corporate,US,Houston,Texas,Central
+CK-12205,Chloris Kastensmidt,Consumer,united states,  PHILADELPHIA  ,,East
+MF-18250,Monica Federle,Corporate,US,Los Angeles,California,West
+JF-15355,Jay Fein,Consumer,USA,Austin,texas,Central
+RA-19945,Ryan Akin,Consumer,united states,Murrieta,California,West
+NG-18355,Nat Gilpin,Corporate,US,New York City,new york,East
+FH-14365,Fred Hopkins,Corporate,United States,philadelphia,Pennsylvania,East
+RL-19615,Rob Lucas,Consumer,United States,Montgomery,Alabama,South
+SC-20050,Sample Company A,Home Office,US,Norwich,Connecticut,East
+ES-14020,Erica Smith,Consumer,USA,San Francisco,California,West
+SK-19990,Sally Knutson,Consumer,US,Fairfield,Connecticut,East
+XP-21865,Xylona Preis,Consumer,united states,San Diego,California,West
+GM-14455,Gary Mitchum,Home Office,United States,Houston,Texas,Central
+VG-21805,Vivek Grady,Corporate,United States,Virginia Beach,virginia,South
+MC-17275,Marc Crier,Consumer,US,Lafayette,louisiana,South
+RB-19645,Robert Barroso,Corporate,US,North Las Vegas,Nevada,West
+VD-21670,Valerie Dominguez,Consumer,United States,Columbia,Tennessee,South
+AC-10660,Anna Chung,Consumer,USA,  HUNTSVILLE  ,  TEXAS  ,Central
+ZC-21910,Zuschuss Carroll,Consumer,USA,Salem,Oregon,West
+EA-14035,Erin Ashbrook,Corporate,US,charlotte,North Carolina,South
+JM-15535,Jessica Myrick,Consumer,USA,Philadelphia,Pennsylvania,East
+SC-20305,Sean Christensen,Consumer,US,Rochester Hills,Michigan,Central
+BF-11170,Ben Ferrer,Home Office,USA,Los Angeles,  CALIFORNIA  ,West
+TB-21355,Todd Boyes,Corporate,United States,New York City,  NEW YORK  ,East
+KB-16240,Karen Bern,Corporate,USA,Los Angeles,,West
+KB-16405,Katrina Bavinger,Home Office,USA,APPLE VALLEY,California,West
+NB-18580,Nicole Brennan,Corporate,USA,  PHILADELPHIA  ,Pennsylvania,East
+JK-15640,Jim Kriz,Home Office,US,New York City,New York,East
+AW-10840,Anthony Witt,Consumer,USA,Allen,Texas,Central
+NR-18550,Nick Radford,Consumer,united states,  AURORA  ,illinois,Central
+PB-18805,Patrick Bzostek,Home Office,USA,Salt Lake City,Utah,West
+JF-15295,Jason Fortune-,Consumer,US,seattle,  WASHINGTON  ,West
+AM-10360,Alice McCarthy,Corporate,united states,grand prairie,Texas,Central
+SH-19975,Sally Hughsby,Corporate,united states,San Francisco,california,West
+JO-15550,Jesus Ocampo,Home Office,United States,Chester,pennsylvania,East
+EM-13825,Elizabeth Moffitt,Corporate,US,Sioux Falls,South Dakota,Central
+TH-21550,Tracy Hopkins,Home Office,US,New York City,New York,East
+DF-13135,David Flashing,Consumer,United States,Vallejo,  CALIFORNIA  ,West
+DK-12895,Dana Kaydos,Consumer,united states,Kenosha,Wisconsin,Central
+AR-10405,Allen Rosenblatt,Corporate,United States,Franklin,  MASSACHUSETTS  ,East
+EM-13810,Eleni McCrary,Corporate,US,Los Angeles,California,West
+SB-20170,Sarah Bern,Consumer,united states,New York City,New York,East
+BG-11695,Brooke Gillingham,Corporate,United States,  CINCINNATI  ,ohio,East
+SW-20455,Shaun Weien,Consumer,USA,Suffolk,Virginia,South
+KD-16345,Katherine Ducich,Consumer,United States,San Francisco,California,West
+PS-19045,Penelope Sewall,Home Office,US,Charlotte,North Carolina,South
+OT-18730,Olvera Toch,Consumer,USA,Los Angeles,  CALIFORNIA  ,West
+DB-13615,Doug Bickford,Consumer,united states,  LOS ANGELES  ,California,West
+SW-20275,Scott Williamson,Consumer,US,Jackson,Mississippi,South
+AS-10630,Ann Steele,Home Office,united states,Pasadena,  TEXAS  ,Central
+SP-20860,Sung Pak,Corporate,united states,Philadelphia,Pennsylvania,East
+RP-19390,Resi Pölking,Consumer,USA,Cleveland,Ohio,East
+CK-12325,Christine Kargatis,Home Office,US,Orem,Utah,West
+CS-12130,Chad Sievert,Consumer,united states,  LOS ANGELES  ,california,West
+MD-17860,Michael Dominguez,Corporate,united states,INDIANAPOLIS,  INDIANA  ,Central
+SB-20290,Sean Braxton,Corporate,United States,houston,Texas,Central
+MA-17995,Michelle Arnett,Home Office,united states,Watertown,new york,East
+JP-15460,Jennifer Patt,Corporate,united states,Oceanside,  NEW YORK  ,East
+CM-12160,Charles McCrossin,Consumer,US,Brownsville,  TEXAS  ,Central
+JM-15580,Jill Matthias,Consumer,united states,Monroe,North Carolina,South
+TN-21040,Tanja Norvell,Home Office,united states,Phoenix,arizona,West
+JK-16090,Juliana Krohn,Consumer,USA,  OMAHA  ,Nebraska,Central
+TS-21340,Toby Swindell,Consumer,US,Houston,Texas,Central
+JC-16105,Julie Creighton,Corporate,united states,Durham,north carolina,South
+SE-20110,Sanjit Engle,Consumer,USA,new york city,New York,East
+CS-11845,Cari Sayre,Corporate,US,  SEATTLE  ,Washington,West
+BD-11770,Bryan Davis,Consumer,USA,Houston,texas,Central
+MK-17905,Michael Kennedy,Corporate,USA,Manchester,Connecticut,East
+ZD-21925,Zuschuss Donatelli,Consumer,United States,San Francisco,California,West
+ER-13855,Elpida Rittenbach,Corporate,USA,Saint Paul,Minnesota,Central
+LC-17140,Logan Currie,Consumer,USA,Dallas,texas,Central
+AH-10585,Angele Hood,Consumer,united states,chicago,Illinois,Central
+RH-19510,Rick Huthwaite,Home Office,USA,PROVIDENCE,,East
+AS-10090,Adam Shillingsburg,Consumer,United States,charlottesville,Virginia,South
+LW-17215,Luke Weiss,Consumer,united states,pasadena,California,West
+BM-11785,Bryan Mills,Consumer,United States,Columbus,Ohio,East
+DC-13285,Debra Catini,Consumer,United States,cottage grove,,Central
+JR-15700,Jocasta Rupert,Consumer,united states,Jacksonville,Florida,South
+EM-14095,Eudokia Martin,Corporate,USA,Los Angeles,California,West
+GM-14500,Gene McClure,Consumer,USA,  PROVIDENCE  ,Rhode Island,East
+AG-10495,Andrew Gjertsen,Corporate,US,Philadelphia,pennsylvania,East
+JL-15130,Jack Lebron,Consumer,US,Houston,Texas,Central
+AY-10555,Andy Yotov,Corporate,US,Oceanside,california,West
+RD-19585,Rob Dowd,Consumer,United States,henderson,Kentucky,South
+BE-11335,Bill Eplett,Home Office,US,  JACKSON  ,  MICHIGAN  ,Central
+FA-14230,Frank Atkinson,Corporate,USA,Long Beach,California,West
+CM-11815,Candace McMahon,Corporate,united states,Pasadena,texas,Central
+FH-14350,Fred Harton,Consumer,US,seattle,Washington,West
+HR-14770,Hallie Redmond,Home Office,United States,Los Angeles,California,West
+FW-14395,Fred Wasserman,Corporate,USA,Huntsville,alabama,South
+BS-11365,Bill Shonely,Corporate,US,New York City,New York,East
+CM-11935,Carlos Meador,Consumer,US,  FAYETTEVILLE  ,  NORTH CAROLINA  ,South
+AG-10270,Alejandro Grove,Consumer,united states,West Jordan,Utah,West
+LE-16810,Laurel Elliston,Consumer,united states,whittier,  CALIFORNIA  ,West
+RE-19405,Ricardo Emerson,Consumer,united states,Kent,Ohio,East
+GH-14665,Greg Hansen,Consumer,united states,  ROUND ROCK  ,Texas,Central
+TB-21280,Toby Braunhardt,Consumer,US,Washington,District of Columbia,East
+VP-21760,Victoria Pisteka,Corporate,United States,San Francisco,California,West
+ON-18715,Odella Nelson,Corporate,USA,Eagan,Minnesota,Central
+AI-10855,Arianne Irving,Consumer,US,Philadelphia,Pennsylvania,East
+HD-14785,Harold Dahlen,Home Office,united states,Philadelphia,Pennsylvania,East
+LH-16750,Larry Hughes,Consumer,US,Charlotte,north carolina,South
+KE-16420,Katrina Edelman,Corporate,United States,BRISTOL,Tennessee,South
+BG-11740,Bruce Geld,Consumer,US,Philadelphia,Pennsylvania,East
+JW-15220,Jane Waco,Corporate,united states,vancouver,Washington,West
+BT-11440,Bobby Trafton,Consumer,USA,  LITTLETON  ,  COLORADO  ,West
+BO-11425,Bobby Odegard,Consumer,USA,  RICHMOND  ,Kentucky,South
+RB-19465,Rick Bensley,Home Office,US,Chicago,illinois,Central
+VG-21790,Vivek Gonzalez,Consumer,US,san diego,California,West
+BV-11245,Benjamin Venier,Corporate,united states,  DES MOINES  ,  IOWA  ,Central
+JM-15250,Janet Martin,Consumer,United States,Charlotte,North Carolina,South
+JM-15655,Jim Mitchum,Corporate,US,Bridgeton,New Jersey,East
+FP-14320,Frank Preis,Consumer,United States,  LOS ANGELES  ,California,West
+AJ-10945,Ashley Jarboe,Consumer,united states,Wilmington,North Carolina,South
+BG-11035,Barry Gonzalez,Consumer,USA,  MONROE  ,Louisiana,South
+EJ-14155,Eva Jacobs,Consumer,united states,GULFPORT,Mississippi,South
+SV-20785,Stewart Visinsky,Consumer,united states,Pueblo,Colorado,West
+LS-17245,Lynn Smith,Consumer,United States,Gladstone,Missouri,Central
+AM-10705,Anne McFarland,Consumer,united states,Auburn,Alabama,South
+JM-15865,John Murray,Consumer,USA,  JAMESTOWN  ,New York,East
+HG-14965,Henry Goldwyn,Corporate,United States,LOS ANGELES,California,West
+JD-15895,Jonathan Doherty,Corporate,united states,  PHILADELPHIA  ,Pennsylvania,East
+BC-11125,Becky Castell,Home Office,USA,peoria,Arizona,West
+SF-20965,Sylvia Foulston,Corporate,USA,  DEARBORN  ,michigan,Central
+AS-10045,Aaron Smayling,Corporate,USA,Jacksonville,North Carolina,South
+RM-19750,Roland Murray,Consumer,United States,  NEW YORK CITY  ,New York,East
+BS-11665,Brian Stugart,Consumer,USA,philadelphia,Pennsylvania,East
+CG-12520,Claire Gute,Consumer,United States,Henderson,  KENTUCKY  ,South
+CH-12070,Cathy Hwang,Home Office,US,Raleigh,North Carolina,South
+GH-14410,Gary Hansen,Home Office,United States,Glendale,Arizona,West
+JP-15520,Jeremy Pistek,Consumer,USA,  SAN FRANCISCO  ,california,West
+SW-20755,Steven Ward,Corporate,USA,New York City,new york,East
+JD-16060,Julia Dunbar,Consumer,United States,San Francisco,California,West
+TB-21055,Ted Butterfield,Consumer,USA,troy,  NEW YORK  ,East
+ST-20530,Shui Tom,Consumer,United States,Parma,Ohio,East
+EM-14140,Eugene Moren,Home Office,US,glendale,  ARIZONA  ,West
+JP-16135,Julie Prescott,Home Office,united states,Columbus,Georgia,South
+TS-21610,Troy Staebel,Consumer,United States,Phoenix,arizona,West
+NC-18535,Nick Crebassa,Corporate,US,Dallas,Texas,Central
+AG-10765,Anthony Garverick,Home Office,USA,Philadelphia,  PENNSYLVANIA  ,East
+EB-13975,Erica Bern,Corporate,united states,Fairfield,California,West
+TS-21370,Todd Sumrall,Corporate,united states,New York City,New York,East
+PN-18775,Parhena Norris,Home Office,United States,New York City,  NEW YORK  ,East
+DM-13015,Darrin Martin,Consumer,US,  ENCINITAS  ,california,West
+BO-11350,Bill Overfelt,Corporate,USA,Los Angeles,California,West
+RM-19375,Raymond Messe,Consumer,United States,Houston,texas,Central
+TB-21400,Tom Boeckenhauer,Consumer,united states,seattle,washington,West
+GT-14710,Greg Tran,Consumer,united states,  HOUSTON  ,Texas,Central
+YC-21895,Yoseph Carroll,Corporate,US,SAN FRANCISCO,California,West
+LW-17125,Liz Willingham,Consumer,US,Norwich,Connecticut,East
+SC-20260,Scott Cohen,Corporate,united states,  SAN FRANCISCO  ,California,West
+GH-14425,Gary Hwang,Consumer,United States,tucson,Arizona,West
+NZ-18565,Nick Zandusky,Home Office,United States,Columbus,ohio,East
+NF-18475,Neil Französisch,Home Office,US,Rockford,Illinois,Central
+DW-13585,Dorothy Wardle,Corporate,USA,Columbus,ohio,East
+SJ-20500,Shirley Jackson,Consumer,USA,Houston,  TEXAS  ,Central
+SW-20350,Sean Wendt,Home Office,USA,Detroit,Michigan,Central
+PK-18910,Paul Knutson,Home Office,US,philadelphia,  PENNSYLVANIA  ,East
+CC-12100,Chad Cunningham,Home Office,USA,  COLUMBUS  ,Indiana,Central
+WB-21850,William Brown,Consumer,united states,PHILADELPHIA,Pennsylvania,East
+SC-20725,Steven Cartwright,Consumer,US,Wilmington,Delaware,East
+RA-19885,Ruben Ausman,Corporate,US,Los Angeles,california,West
+IM-15055,Ionia McGrath,Consumer,United States,  ROSEVILLE  ,California,West
+FM-14290,Frank Merwin,Home Office,united states,Los Angeles,California,West
+SC-20680,Steve Carroll,Home Office,USA,Columbus,Georgia,South
+CK-12760,Cyma Kinney,Corporate,united states,Linden,New Jersey,East
+SC-20770,Stewart Carmichael,Corporate,US,Decatur,Alabama,South
+PO-18850,Patrick O'Brill,Consumer,USA,Philadelphia,Pennsylvania,East
+MH-17620,Matt Hagelstein,Corporate,US,San Francisco,California,West
+MC-18100,Mick Crebagga,Consumer,united states,El Paso,Texas,Central
+JL-15235,Janet Lee,Consumer,United States,chicago,  ILLINOIS  ,Central
+JE-15715,Joe Elijah,Consumer,united states,Broomfield,colorado,West
+HK-14890,Heather Kirkland,Corporate,USA,Franklin,Tennessee,South
+DK-13150,David Kendrick,Corporate,USA,decatur,Illinois,Central
+KT-16465,Kean Takahito,Consumer,US,los angeles,California,West
+MS-17770,Maxwell Schwartz,Consumer,United States,New York City,new york,East
+KM-16225,Kalyca Meade,Corporate,united states,New York City,New York,East
+LB-16795,Laurel Beltran,Home Office,USA,Highland Park,Illinois,Central
+AW-10930,Arthur Wiediger,Home Office,US,  AURORA  ,  ILLINOIS  ,Central
+MH-17290,Marc Harrigan,Home Office,united states,Los Angeles,California,West
+AT-10435,Alyssa Tate,Home Office,US,Los Angeles,California,West
+NM-18520,Neoma Murray,Consumer,united states,Riverside,California,West
+FC-14245,Frank Carlisle,Home Office,united states,  LAKEWOOD  ,Ohio,East
+VS-21820,Vivek Sundaresam,Consumer,united states,Los Angeles,California,West
+JK-15370,Jay Kimmel,Consumer,US,Long Beach,California,West
+JG-15160,James Galang,Consumer,US,Los Angeles,California,West
+SS-20875,Sung Shariari,Consumer,United States,DALLAS,texas,Central
+CP-12085,Cathy Prescott,Corporate,US,norwich,Connecticut,East
+BE-11410,Bobby Elias,Consumer,US,  LANCASTER  ,  OHIO  ,East
+SC-20800,Stuart Calhoun,Consumer,USA,Houston,texas,Central
+MG-18145,Mike Gockenbach,Consumer,united states,Philadelphia,pennsylvania,East
+SJ-20125,Sanjit Jacobs,Home Office,USA,New Brunswick,New Jersey,East
+KA-16525,Kelly Andreada,Consumer,united states,ONTARIO,  CALIFORNIA  ,West
+AG-10525,Andy Gerbode,Corporate,United States,Saint Petersburg,Florida,South
+PA-19060,Pete Armstrong,Home Office,united states,Orland Park,Illinois,Central
+AS-10240,Alan Shonely,Consumer,United States,Tampa,Florida,South
+CT-11995,Carol Triggs,Consumer,US,Rochester,Minnesota,Central
+TG-21310,Toby Gnade,Consumer,USA,Los Angeles,California,West
+MG-17890,Michael Granlund,Home Office,USA,clinton,Maryland,East
+HM-14980,Henry MacAllister,Consumer,United States,New York City,New York,East
+BB-10990,Barry Blumstein,Corporate,United States,Inglewood,California,West
+AA-10375,Allen Armold,Consumer,USA,  MESA  ,Arizona,West
+DL-12925,Daniel Lacy,Consumer,United States,Oceanside,California,West
+KM-16375,Katherine Murray,Home Office,United States,Salem,Virginia,South
+RH-19495,Rick Hansen,Consumer,United States,  ROCHESTER  ,Minnesota,Central
+MH-17455,Mark Hamilton,Consumer,US,Jacksonville,North Carolina,South
+MP-17470,Mark Packer,Home Office,US,New York City,New York,East
+SM-20005,Sally Matthias,Consumer,united states,  NEW YORK CITY  ,New York,East
+GP-14740,Guy Phonely,Corporate,USA,Lancaster,Pennsylvania,East
+AR-10825,Anthony Rawles,Corporate,United States,Vancouver,Washington,West
+MM-17260,Magdelene Morse,Consumer,USA,Wilmington,  DELAWARE  ,East
+ME-18010,Michelle Ellison,Corporate,United States,San Francisco,California,West
+MD-17860,Michael Dominguez,Corporate,united states,Indianapolis,  INDIANA  ,Central
+SL-20155,Sara Luxemburg,Home Office,US,  JACKSONVILLE  ,Florida,South
+CV-12805,Cynthia Voltz,Corporate,US,New York City,New York,East
+TS-21655,Trudy Schmidt,Consumer,United States,Milwaukee,Wisconsin,Central
+JB-15925,Joni Blumstein,Consumer,US,Dublin,Ohio,East
+AJ-10960,Astrea Jones,Consumer,united states,Rochester,  NEW YORK  ,East
+TC-21475,Tony Chapman,Home Office,USA,Columbus,Georgia,South
+LO-17170,Lori Olson,Corporate,USA,  LA QUINTA  ,,West
+AH-10195,Alan Haines,Corporate,United States,Tamarac,Florida,South
+BT-11530,Bradley Talbott,Home Office,USA,  LOS ANGELES  ,California,West
+KM-16660,Khloe Miller,Consumer,united states,Roswell,Georgia,South
+PB-19105,Peter Bühler,Consumer,United States,Evanston,illinois,Central
+GZ-14470,Gary Zandusky,Consumer,United States,Rochester,Minnesota,Central
+VT-21700,Valerie Takahito,Home Office,United States,Philadelphia,Pennsylvania,East
+DB-13555,Dorothy Badders,Corporate,US,jacksonville,Florida,South
+KN-16705,Kristina Nunn,Home Office,united states,Fort Collins,Colorado,West
+GZ-14545,George Zrebassa,Corporate,united states,Lawrence,Massachusetts,East
+JB-16045,Julia Barnett,Home Office,United States,Columbus,Georgia,South
+CD-11980,Carol Darley,Consumer,United States,Tyler,Texas,Central
+MW-18235,Mitch Willingham,Corporate,united states,  VIRGINIA BEACH  ,Virginia,South
+EM-13960,Eric Murdock,Consumer,USA,  PHILADELPHIA  ,  PENNSYLVANIA  ,East
+MC-17425,Mark Cousins,Corporate,united states,Mobile,Alabama,South
+LT-17110,Liz Thompson,Consumer,United States,Lancaster,California,West
+BE-11455,Brad Eason,Home Office,United States,Olathe,Kansas,Central
+RH-19600,Rob Haberlin,Consumer,US,  HUNTSVILLE  ,Alabama,South
+JW-16075,Julia West,Consumer,united states,Philadelphia,Pennsylvania,East
+JW-15955,Joni Wasserman,Consumer,united states,  OAKLAND  ,California,West
+KH-16510,Keith Herrera,Consumer,USA,San Francisco,California,West

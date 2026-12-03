@@ -1,0 +1,7 @@
+Check,Before,After,% Improvement
+Duplicate customer records,24,0,100.0
+Duplicate order lines,251,0,100.0
+Sales values stored as currency text,2557,0,100.0
+Mixed Order Date formats,2,1,50.0
+Negative Quantity values,210,0,100.0
+Orphan return records (no matching order),15,15,0.0
